@@ -40,14 +40,14 @@ export const CharactersPage: React.FC = () => {
       
       {/* Header */}
       <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-950/60 border border-purple-500/40 text-purple-400 text-xs font-cyber">
-          <Sparkles className="w-3.5 h-3.5" /> METAVERSE CHARACTER MATRIX
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/60 border border-emerald-500/40 text-emerald-400 text-xs font-cyber font-bold">
+          <Sparkles className="w-3.5 h-3.5" /> MINECRAFT EDU CHARACTER MATRIX
         </div>
-        <h1 className="text-3xl font-cyber font-black text-white tracking-wider uppercase">
-          CHAMPIONS OF KNOWLEDGE
+        <h1 className="text-3xl font-heading font-black text-white tracking-tight uppercase">
+          MINECRAFT <span className="text-emerald-400">HEROES</span> & VOXEL CHAMPIONS
         </h1>
         <p className="text-xs sm:text-sm text-slate-400 max-w-3xl">
-          Six original anime-inspired classes designed to turn your academic discipline into tactical in-game abilities, skill trees, and cosmetics.
+          Six legendary Minecraft-inspired cyber champions designed to turn your academic discipline into tactical in-game abilities, combat buffs, and unlockable gear.
         </p>
       </div>
 

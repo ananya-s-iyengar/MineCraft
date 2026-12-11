@@ -68,7 +68,7 @@ export const SQLEscapeGame: React.FC = () => {
       title: 'Chamber 1 — The Clearance Protocol',
       story: 'You are locked in the Sub-Level 1 terminal. To trigger the hatch release, query the `employees` table to identify all personnel with a clearance level >= 4.',
       objective: 'Write a SQL query to SELECT name and clearance from `employees` WHERE clearance >= 4.',
-      initialQuery: `SELECT name, clearance \nFROM employees \nWHERE clearance >= 4;`,
+      initialQuery: `-- Query employees table to find clearance >= 4\nSELECT name, clearance \nFROM employees \nWHERE `,
       hint: 'Use `SELECT name, clearance FROM employees WHERE clearance >= 4;`',
       targetCheck: (rows) => {
         if (!rows || rows.length < 3) return false;
@@ -80,7 +80,7 @@ export const SQLEscapeGame: React.FC = () => {
       title: 'Chamber 2 — The Critical Breach Log',
       story: 'The second airlock is sealed. Inspect the `security_logs` table and retrieve only the logs where `severity` is equal to "CRITICAL" ordered by `log_id` descending.',
       objective: 'SELECT log_id, action, severity FROM security_logs WHERE severity = "CRITICAL" ORDER BY log_id DESC;',
-      initialQuery: `SELECT log_id, action, severity \nFROM security_logs \nWHERE severity = 'CRITICAL' \nORDER BY log_id DESC;`,
+      initialQuery: `-- Query security_logs for severity = 'CRITICAL'\nSELECT log_id, action, severity \nFROM security_logs \nWHERE `,
       hint: 'Filter with `WHERE severity = "CRITICAL"` and sort with `ORDER BY log_id DESC;`',
       targetCheck: (rows) => {
         if (!rows || rows.length !== 2) return false;
@@ -92,7 +92,7 @@ export const SQLEscapeGame: React.FC = () => {
       title: 'Chamber 3 — Vault Door Clearance Link',
       story: 'The master vault door requires matching employees with clearance suitable for sector Alpha doors. Perform a JOIN or filter to get vault doors with min_clearance >= 4.',
       objective: 'SELECT door_id, sector, security_code FROM vault_doors WHERE min_clearance >= 4;',
-      initialQuery: `SELECT door_id, sector, security_code \nFROM vault_doors \nWHERE min_clearance >= 4;`,
+      initialQuery: `-- Query vault_doors for min_clearance >= 4\nSELECT door_id, sector, security_code \nFROM vault_doors \nWHERE `,
       hint: 'Use `SELECT door_id, sector, security_code FROM vault_doors WHERE min_clearance >= 4;`',
       targetCheck: (rows) => {
         if (!rows || rows.length !== 2) return false;
@@ -157,12 +157,16 @@ export const SQLEscapeGame: React.FC = () => {
             setTimeout(() => {
               sounds.playLevelUp();
               setCurrentRoomIdx(currentRoomIdx + 1);
-            }, 1000);
+            }, 1200);
           } else {
             sounds.playLevelUp();
             setIsVictorious(true);
             completeGame('sql-escape', 280, 110);
           }
+        } else {
+          // Strictly reject incorrect query results and block progression
+          sounds.playError();
+          setErrorMessage("❌ Query ran, but chamber lock remains ENGAGED. Returned rows do not satisfy the exact security objective. Check your WHERE / ORDER BY clause.");
         }
       } catch (err: any) {
         sounds.playError();

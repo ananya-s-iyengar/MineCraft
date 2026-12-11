@@ -3,116 +3,116 @@ import { CharacterClass, AICompanion, AcademicWorld, Achievement, MarketplaceIte
 export const MOCK_CHARACTERS: CharacterClass[] = [
   {
     id: 'the-shadow',
-    name: 'The Shadow',
-    specialisation: 'Cybersecurity, Investigation & Digital Defence',
-    description: 'An elite digital operative fluent in zero-day vulnerabilities, cryptographic protocols, and offensive forensics.',
-    lore: 'Grinding through the subterranean network corridors of Techverse, The Shadow is a goated white-hat operator who defends the Minecraft Edu Knowledge Vaults against Null Order exploits.',
-    avatar: 'https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80',
-    primaryColor: '#00E5FF',
-    stats: { intellect: 94, agility: 96, defense: 88, strategy: 90 },
+    name: 'Steve Netherblade',
+    specialisation: 'Cybersecurity, PenTesting & Digital Defense',
+    description: 'A goated Netherite cyber-assassin fluent in zero-day exploit analysis, cryptographic firewalls, and memory forensics.',
+    lore: 'Forged in the obsidian core of Techverse. Steve wields dual glowing cyber-swords that dismantle DDoS botnets and sever unauthorized socket connections in one stroke.',
+    avatar: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=600&auto=format&fit=crop&q=80',
+    primaryColor: '#00F0FF',
+    stats: { intellect: 96, agility: 98, defense: 91, strategy: 93 },
     skills: [
-      { name: 'Firewall Surge', type: 'Active', description: 'Deploys an instant packet filter that nullifies opponent cyber-attacks.', icon: 'Shield' },
-      { name: 'Packet Sniffer', type: 'Passive', description: 'Reveals hidden enemy vulnerabilities and memory leaks.', icon: 'Eye' },
-      { name: 'Zero-Day Singularity', type: 'Ultimate', description: 'Executes a master exploit routine that overclocks system efficiency by 200%.', icon: 'Zap' },
+      { name: 'Nether Firewall Shield', type: 'Active', description: 'Summons an obsidian packet barrier that reflects 100% of incoming malware.', icon: 'Shield' },
+      { name: 'Packet Sniffer Sight', type: 'Passive', description: 'Reveals hidden enemy array bounds and off-by-one vulnerabilities.', icon: 'Eye' },
+      { name: 'Zero-Day Nether Strike', type: 'Ultimate', description: 'Deploys an instant kernel patch dealing 250% critical damage to cyber-bosses.', icon: 'Zap' },
     ],
     unlockableOutfits: [
-      { id: 'shadow-neon', name: 'Cyber Stealth Exosuit', rarity: 'Rare', cost: 350, preview: 'Neon cyan cloaked battle-weave' },
-      { id: 'shadow-void', name: 'Null-Specter Armor', rarity: 'Legendary', cost: 1200, preview: 'Obsidian voidplate with reactive energy pulse' }
+      { id: 'shadow-neon', name: 'Netherite Cyber Cloak', rarity: 'Rare', cost: 350, preview: 'Obsidian weave with glowing cyan runic circuitry' },
+      { id: 'shadow-void', name: 'Ender Warden Exosuit', rarity: 'Legendary', cost: 1200, preview: 'Sculk-infused void armor with sonic pulse aura' }
     ]
   },
   {
     id: 'the-architect',
-    name: 'The Architect',
-    specialisation: 'Programming, Software Architecture & Cloud Engineering',
-    description: 'A master systems designer who transforms raw logic into scalable, distributed digital reality.',
-    lore: 'Lead world architect of Minecraft Edu. The Architect crafts scalable distributed clusters and perceives complex backend architectures with pure main character energy.',
-    avatar: 'https://images.unsplash.com/photo-1563089145-599997674d42?w=600&auto=format&fit=crop&q=80',
-    primaryColor: '#8B5CF6',
-    stats: { intellect: 98, agility: 82, defense: 89, strategy: 95 },
+    name: 'Alex CyberCrafter',
+    specialisation: 'Programming, Redstone Logic & Distributed Systems',
+    description: 'A master world-builder who transforms complex Python & Rust logic into self-healing distributed cloud clusters.',
+    lore: 'Master architect of the Minecraft Edu Mainframe. Alex constructs multi-threaded microservice pipelines with pure main character energy.',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=80',
+    primaryColor: '#10B981',
+    stats: { intellect: 99, agility: 86, defense: 92, strategy: 97 },
     skills: [
-      { name: 'Algorithmic Overclock', type: 'Active', description: 'Reduces time complexity of all active operations to O(1).', icon: 'Cpu' },
-      { name: 'Clean Code Aura', type: 'Passive', description: 'Reduces runtime bugs and syntax friction automatically.', icon: 'Code' },
-      { name: 'Infinite Cluster Deployment', type: 'Ultimate', description: 'Instantiates microservice clusters that scale throughput to infinity.', icon: 'Server' },
+      { name: 'Redstone Clock Overclock', type: 'Active', description: 'Reduces time complexity of all operations to O(1) for 3 turns.', icon: 'Cpu' },
+      { name: 'Clean Code Aura', type: 'Passive', description: 'Nullifies runtime syntax errors and regenerates 20 HP per solved challenge.', icon: 'Code' },
+      { name: 'Infinite Shard Cluster', type: 'Ultimate', description: 'Spawns 10 parallel worker threads that vaporize boss health bars.', icon: 'Server' },
     ],
     unlockableOutfits: [
-      { id: 'arch-matrix', name: 'Quantum Dev Robes', rarity: 'Rare', cost: 350, preview: 'Holographic weave embedded with code glyphs' },
-      { id: 'arch-divine', name: 'System Architect Crown', rarity: 'Legendary', cost: 1500, preview: 'Gold and electric violet high-tech ceremonial vestments' }
+      { id: 'arch-matrix', name: 'Diamond Redstone Dev Robes', rarity: 'Rare', cost: 350, preview: 'Emerald-threaded armor with holographic syntax visor' },
+      { id: 'arch-divine', name: 'Overworld Architect Crown', rarity: 'Legendary', cost: 1500, preview: 'Prismatic crystal armor with infinite render distance' }
     ]
   },
   {
     id: 'the-sovereign',
-    name: 'The Sovereign',
-    specialisation: 'Business Strategy, Leadership & Startup Governance',
-    description: 'A charismatic titan who commands markets, orchestrates capital growth, and leads empires through volatile disruption.',
-    lore: 'Rose from the trading spires of Executive City to unite fractured conglomerates under ethical, high-velocity venture syndicates.',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=80',
-    primaryColor: '#FFD700',
-    stats: { intellect: 91, agility: 84, defense: 95, strategy: 99 },
+    name: 'Valerie EmeraldHeart',
+    specialisation: 'Venture Capital, Startup Scaling & MBA Strategy',
+    description: 'A charismatic venture builder who commands simulated markets, closes $10M seed rounds, and executes hostile takeovers.',
+    lore: 'Built Executive City from a 2-person garage into a multi-billion dollar metaverse conglomerate. Knows unit economics inside out.',
+    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format&fit=crop&q=80',
+    primaryColor: '#FFB800',
+    stats: { intellect: 94, agility: 88, defense: 97, strategy: 99 },
     skills: [
-      { name: 'Capital Injection', type: 'Active', description: 'Boosts resource yield by 150% during critical market pivots.', icon: 'DollarSign' },
-      { name: 'Corporate Monopoly', type: 'Passive', description: 'Passive negotiation bonus in all competitive corporate matches.', icon: 'TrendingUp' },
-      { name: 'Hostile Takeover', type: 'Ultimate', description: 'Assimilates opposing market shares and accelerates valuation growth.', icon: 'Crown' },
+      { name: 'Series A Capital Blast', type: 'Active', description: 'Boosts corporate revenue yield by 200% and resets burn rate.', icon: 'DollarSign' },
+      { name: 'Venture Monopoly Aura', type: 'Passive', description: 'Reduces competitor market share and increases viral growth by 35%.', icon: 'TrendingUp' },
+      { name: 'Unicorn IPO Takeover', type: 'Ultimate', description: 'Instant valuation multiplier that unlocks tier-3 enterprise contracts.', icon: 'Crown' },
     ],
     unlockableOutfits: [
-      { id: 'sov-haute', name: 'Venture Executive Suit', rarity: 'Rare', cost: 400, preview: 'Nanoweave tailored luxury tuxedo with gold lapel pins' },
-      { id: 'sov-emperor', name: 'Galactic Mogul Regalia', rarity: 'Legendary', cost: 1400, preview: 'Starlight silk cloak with golden telemetry HUD' }
+      { id: 'sov-haute', name: 'Wall Street Emerald Tuxedo', rarity: 'Rare', cost: 400, preview: 'Nanoweave tailored gold pinstripe suit' },
+      { id: 'sov-emperor', name: 'Unicorn Founder Regalia', rarity: 'Legendary', cost: 1400, preview: 'Starlight velvet cape with animated stock ticker HUD' }
     ]
   },
   {
     id: 'the-oracle',
-    name: 'The Oracle',
-    specialisation: 'Data Science, Predictive Intelligence & Neural Models',
-    description: 'A visionary mathematician who decodes the universe through tensor networks, probability fields, and massive datasets.',
-    lore: 'Trained in deep statistical sanctuaries of Data Realm, The Oracle can foresee market crashes, system bottlenecks, and cosmic data anomalies.',
-    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop&q=80',
-    primaryColor: '#EC4899',
-    stats: { intellect: 99, agility: 80, defense: 86, strategy: 97 },
+    name: 'Nova Stargazer',
+    specialisation: 'Data Science, Machine Learning & Predictive Neural Tensors',
+    description: 'A dimensional mathematician who decodes deep learning loss curves, stochastic tensors, and cosmic anomalies.',
+    lore: 'Resides inside the Tensor Core of Data Realm. Foresees market swings, algorithmic drift, and predictive models with 99.9% accuracy.',
+    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&auto=format&fit=crop&q=80',
+    primaryColor: '#FF2E93',
+    stats: { intellect: 99, agility: 82, defense: 89, strategy: 98 },
     skills: [
-      { name: 'Predictive Inference', type: 'Active', description: 'Accurately forecasts optimal choices in multi-branch decisions.', icon: 'Activity' },
-      { name: 'Vector Embedding', type: 'Passive', description: 'Accelerates pattern recognition in complex datasets.', icon: 'Database' },
-      { name: 'Monte Carlo Storm', type: 'Ultimate', description: 'Simulates 1,000,000 probabilistic outcomes to guarantee victory.', icon: 'Sparkles' },
+      { name: 'Tensor Flow Burst', type: 'Active', description: 'Visualizes gradient descent pathways to identify optimal model weights.', icon: 'Activity' },
+      { name: 'Feature Vector Harmony', type: 'Passive', description: 'Automatically prunes collinear noise and handles missing data gracefully.', icon: 'Database' },
+      { name: 'Monte Carlo Singularity', type: 'Ultimate', description: 'Simulates 10,000,000 epoch outcomes to guarantee zero testing loss.', icon: 'Sparkles' },
     ],
     unlockableOutfits: [
-      { id: 'oracle-stellar', name: 'Neural Nebula Gown', rarity: 'Rare', cost: 380, preview: 'Cosmic pink flowing dress with animated constellation threads' },
-      { id: 'oracle-quantum', name: 'Omniscient Mind Array', rarity: 'Legendary', cost: 1350, preview: 'Floating halo of high-density neural processors' }
+      { id: 'oracle-stellar', name: 'Neural Nebula Gown', rarity: 'Rare', cost: 380, preview: 'Cosmic magenta dress with dynamic loss curve animations' },
+      { id: 'oracle-quantum', name: 'Quantum Oracle Halo', rarity: 'Legendary', cost: 1350, preview: 'Levitating array of tensor floating cores' }
     ]
   },
   {
     id: 'the-merchant',
-    name: 'The Merchant',
-    specialisation: 'Accounting, Forensic Audit & Wealth Management',
-    description: 'A forensic financial mastermind who detects hidden ledger anomalies, balances global accounts, and optimizes returns.',
-    lore: 'Guardian of the Minecraft Edu Treasury Ledger. The Merchant ensures that every emerald, credit, and equity transaction across academic biomes remains fully audited.',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80',
+    name: 'Darius GoldenLedger',
+    specialisation: 'Forensic Accounting, CA Audit & Wealth Management',
+    description: 'A forensic accounting inquisitor who catches phantom sales, balances global ledgers, and detects balance sheet fraud.',
+    lore: 'Chief Auditor of the Minecraft Edu Treasury. No debit or credit escapes Darius without passing strict GAAP & IFRS reconciliation.',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=80',
     primaryColor: '#10B981',
-    stats: { intellect: 93, agility: 85, defense: 92, strategy: 93 },
+    stats: { intellect: 95, agility: 87, defense: 94, strategy: 94 },
     skills: [
-      { name: 'Forensic Audit', type: 'Active', description: 'Instantly identifies fraudulent debit/credit entries in financial balances.', icon: 'Search' },
-      { name: 'Compound Yield', type: 'Passive', description: 'Boosts Edu Emerald rewards earned from all games by 25%.', icon: 'PiggyBank' },
-      { name: 'Golden Balance Sheet', type: 'Ultimate', description: 'Perfects financial equilibrium, granting double XP on commerce trials.', icon: 'Scale' },
+      { name: 'Forensic Audit Strike', type: 'Active', description: 'Exposes fictitious journal entries and freezes corrupt transaction nodes.', icon: 'Search' },
+      { name: 'Emerald Compound Yield', type: 'Passive', description: 'Increases all in-game emerald and XP payouts by 30%.', icon: 'PiggyBank' },
+      { name: 'Golden Balance Sheet', type: 'Ultimate', description: 'Restores mathematical equilibrium, dealing double damage to financial fraud bosses.', icon: 'Scale' },
     ],
     unlockableOutfits: [
-      { id: 'merchant-emerald', name: 'Wall Street Cyber Cloak', rarity: 'Rare', cost: 320, preview: 'Emerald green silk vest with augmented reality balance ledger' },
-      { id: 'merchant-gold', name: 'Treasury Guild Master Uniform', rarity: 'Epic', cost: 950, preview: 'Imperial gilded velvet coat with golden ledger sigil' }
+      { id: 'merchant-emerald', name: 'Vault Keeper Longcoat', rarity: 'Rare', cost: 320, preview: 'Gilded emerald coat with ledger HUD monocular' },
+      { id: 'merchant-gold', name: 'Imperial Auditor Regalia', rarity: 'Epic', cost: 950, preview: 'Velvet uniform embossed with gold scales of justice' }
     ]
   },
   {
     id: 'the-alchemist',
-    name: 'The Alchemist',
-    specialisation: 'Natural Science, Biotech & Advanced Physics',
-    description: 'A pioneer researcher bridging quantum thermodynamics, molecular synthesis, and bio-environmental engineering.',
-    lore: 'Master of the Biosphere domes. The Alchemist transmutes complex scientific laws into renewable energy and ecological resilience.',
-    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&auto=format&fit=crop&q=80',
-    primaryColor: '#2563EB',
-    stats: { intellect: 97, agility: 83, defense: 91, strategy: 92 },
+    name: 'Elixir Flux',
+    specialisation: 'Quantum Chemistry, Molecular Synthesis & Biotech',
+    description: 'A mad-genius scientist bridging quantum thermodynamics, genetic CRISPR splicing, and clean fusion reactions.',
+    lore: 'Master of the Biosphere research domes. Synthesizes renewable zero-point energy blocks and heals ecological biomes.',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80',
+    primaryColor: '#8B5CF6',
+    stats: { intellect: 98, agility: 85, defense: 93, strategy: 94 },
     skills: [
-      { name: 'Molecular Catalyst', type: 'Active', description: 'Accelerates laboratory experiments and hypothesis validations.', icon: 'FlaskConical' },
-      { name: 'Entropy Inversion', type: 'Passive', description: 'Reduces energy costs for all analytical simulations.', icon: 'Atom' },
-      { name: 'Quantum Fusion Beam', type: 'Ultimate', description: 'Unleashes clean zero-point energy to solve unsolvable scientific equations.', icon: 'Sun' },
+      { name: 'Molecular Catalyst', type: 'Active', description: 'Accelerates reaction kinetics to solve complex lab simulations in seconds.', icon: 'FlaskConical' },
+      { name: 'Entropy Inversion', type: 'Passive', description: 'Reduces energy costs of experiments and restores laboratory shields.', icon: 'Atom' },
+      { name: 'Quantum Fusion Beam', type: 'Ultimate', description: 'Unleashes zero-point reaction energy to vaporize unsolvable equations.', icon: 'Sun' },
     ],
     unlockableOutfits: [
-      { id: 'alch-bio', name: 'Biosafety Grade-X Hazard Suit', rarity: 'Rare', cost: 350, preview: 'Cobalt blue composite polymer research suit' },
-      { id: 'alch-solar', name: 'Celestial Transmuter Mantle', rarity: 'Epic', cost: 900, preview: 'Iridescent solar fabric with liquid element canisters' }
+      { id: 'alch-bio', name: 'Biosafety Hazard Exosuit', rarity: 'Rare', cost: 350, preview: 'Ultraviolet titanium hazard armor with fluid vials' },
+      { id: 'alch-solar', name: 'Celestial Transmuter Mantle', rarity: 'Epic', cost: 900, preview: 'Iridescent solar fabric with glowing plasma canisters' }
     ]
   }
 ];
