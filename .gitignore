@@ -1,0 +1,16 @@
+﻿node_modules/
+dist/
+dist-ssr/
+*.local
+.npm
+.eslintcache
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.local
+.DS_Store
+Thumbs.db
