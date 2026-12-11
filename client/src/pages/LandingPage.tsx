@@ -158,12 +158,12 @@ export const LandingPage: React.FC = () => {
       <div className="text-center space-y-4 pt-2 relative">
         
         {/* Giant Minecraft Style Voxel Logo */}
-        <div className="relative inline-block">
+        <div className="flex flex-col items-center justify-center gap-1">
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.5 }}
-            className="text-5xl sm:text-7xl lg:text-8xl font-heading font-black tracking-tighter uppercase drop-shadow-[0_10px_25px_rgba(0,0,0,0.9)]"
+            className="text-4xl sm:text-6xl lg:text-7xl font-heading font-black tracking-tighter uppercase drop-shadow-[0_10px_25px_rgba(0,0,0,0.9)]"
           >
             <span className="bg-gradient-to-b from-[#A7F3D0] via-[#10B981] to-[#047857] bg-clip-text text-transparent">
               MINECRAFT
@@ -174,19 +174,14 @@ export const LandingPage: React.FC = () => {
             </span>
           </motion.div>
 
-          {/* Minecraft Yellow Animated Splash Text */}
-          <motion.div
-            initial={{ rotate: -12, scale: 0.8 }}
-            animate={{ rotate: -8, scale: [1, 1.08, 1] }}
-            transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
-            className="absolute -bottom-4 right-0 sm:right-6 bg-gradient-to-r from-amber-300 to-yellow-400 text-black px-3 py-1 rounded-lg font-cyber font-black text-xs sm:text-sm tracking-wide uppercase shadow-[0_4px_15px_rgba(255,215,0,0.6)] border-2 border-black"
-          >
-            {splashText}
-          </motion.div>
+          <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/40 text-amber-300 text-[11px] font-cyber tracking-widest uppercase">
+            <span>✨</span>
+            <span>{splashText}</span>
+          </div>
         </div>
 
         {/* Game Mode Navigation Tabs */}
-        <div className="flex items-center justify-center gap-2 pt-4">
+        <div className="flex items-center justify-center gap-2 pt-2">
           {[
             { id: 'play', label: '▶ START GAME', icon: '🎮' },
             { id: 'arcade', label: '⚔️ ARCADE (8 GAMES)', icon: '🕹️' },
