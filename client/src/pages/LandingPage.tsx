@@ -19,14 +19,12 @@ export const LandingPage: React.FC = () => {
   const [hotbarSlot, setHotbarSlot] = useState(0);
 
   const splashes = [
-    "Learn. Build. Craft. Slay!",
-    "100% Browser Playable!",
-    "No Boring Lectures!",
-    "Slay Your Exams with Zero Ls!",
-    "Redstone Logic Certified!",
-    "Collect All Emeralds!",
-    "5 Socratic AI Mentors Online!",
-    "Big Brain Energy Only!"
+    "Learn. Build. Slay!",
+    "100% Playable",
+    "Zero Lectures",
+    "Redstone Ready",
+    "Collect Emeralds",
+    "5 AI Mentors Online"
   ];
 
   useEffect(() => {
@@ -59,35 +57,35 @@ export const LandingPage: React.FC = () => {
       reward: '+300 XP • +120 💎',
       route: '/games/code-combat',
       image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80',
-      desc: 'Strike bosses by solving real Python & JS coding puzzles.'
+      desc: 'Battle bosses with Python & JS code.'
     },
     {
       id: 'sql-escape',
-      title: 'SQL ESCAPE ROOM',
-      type: 'SECURITY VAULT',
+      title: 'SQL ESCAPE',
+      type: 'DATABASE VAULT',
       icon: '🗝️',
       color: 'from-purple-500 to-pink-600',
       border: 'border-purple-400',
       reward: '+280 XP • +110 💎',
       route: '/games/sql-escape',
       image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop&q=80',
-      desc: 'Crack open security vaults with live relational SQL queries.'
+      desc: 'Crack vault doors with SQL queries.'
     },
     {
       id: 'cyber-defence',
-      title: 'CYBER DEFENCE SOC',
-      type: 'THREAT RADAR',
+      title: 'CYBER SOC',
+      type: 'SECURITY OPS',
       icon: '🛡️',
       color: 'from-cyan-500 to-blue-600',
       border: 'border-cyan-400',
       reward: '+350 XP • +150 💎',
       route: '/games/cyber-defence',
       image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&auto=format&fit=crop&q=80',
-      desc: 'Triage live malware intrusions and configure firewalls.'
+      desc: 'Defend against live malware attacks.'
     },
     {
       id: 'startup-tycoon',
-      title: 'STARTUP TYCOON',
+      title: 'TYCOON SIM',
       type: 'BUSINESS SIM',
       icon: '🚀',
       color: 'from-amber-500 to-orange-600',
@@ -95,7 +93,7 @@ export const LandingPage: React.FC = () => {
       reward: '+360 XP • +160 💎',
       route: '/games/startup-tycoon',
       image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80',
-      desc: 'Build a $1M tech unicorn, hire engineers, and win market share.'
+      desc: 'Scale a $1M tech startup.'
     }
   ];
 
@@ -222,36 +220,36 @@ export const LandingPage: React.FC = () => {
           <div className="max-w-2xl mx-auto space-y-3.5">
             {[
               {
-                title: 'SINGLEPLAYER: STORY QUESTS',
-                subtitle: 'Neutralize the Null Order across subject biomes',
+                title: 'STORY QUESTS',
+                subtitle: 'Singleplayer campaign & boss raids',
                 route: '/story',
                 icon: '📜',
                 color: 'hover:border-purple-400 hover:bg-purple-950/40'
               },
               {
-                title: 'RANKED 1V1 ACADEMIC ARENA',
-                subtitle: 'Challenge speedrunners in live subject duels',
+                title: '1V1 ARENA',
+                subtitle: 'Ranked multiplayer duels',
                 route: '/arena',
                 icon: '⚔️',
                 color: 'hover:border-red-400 hover:bg-red-950/40'
               },
               {
-                title: 'PLAYABLE MINI-GAMES (8 MODES)',
-                subtitle: 'Code Combat, SQL Escape, Cyber Defence SOC, Tycoon',
+                title: 'ARCADE (8 GAMES)',
+                subtitle: 'Code Combat, SQL Escape, Cyber SOC & more',
                 route: '/games',
                 icon: '🎮',
                 color: 'hover:border-emerald-400 hover:bg-emerald-950/40'
               },
               {
-                title: 'ACADEMIC BIOMES & UNIVERSE MAP',
-                subtitle: 'Techverse, Trade Empire, Executive City, Data Realm',
+                title: 'REALMS MAP',
+                subtitle: 'Explore academic biomes & stream tracks',
                 route: '/universe',
                 icon: '🗺️',
                 color: 'hover:border-cyan-400 hover:bg-cyan-950/40'
               },
               {
-                title: 'AI COMPANIONS & TUTOR SANCTUARY',
-                subtitle: 'Socratic dialogue with Kael, Lyra, Axel, Seraphina & Riven',
+                title: 'AI MENTORS',
+                subtitle: 'Socratic dialogue with 5 AI companions',
                 route: '/companions',
                 icon: '🤖',
                 color: 'hover:border-pink-400 hover:bg-pink-950/40'
